@@ -28,6 +28,8 @@ include:
   - component: gitlab.com/thelabnyc/thelab-ci-components/precommit@0.11.0
   - component: gitlab.com/thelabnyc/thelab-ci-components/publish-gitlab-release@0.11.0
   - component: gitlab.com/thelabnyc/thelab-ci-components/publish-to-npm@0.11.0
+    inputs:
+      image: node:26
 
 test:
   stage: test
@@ -40,5 +42,4 @@ test:
     - node ./dist/main.js --help
   parallel:
     matrix:
-      - IMAGE: node:22
-      - IMAGE: node:24
+      - IMAGE: node:26
