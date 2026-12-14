@@ -19,14 +19,15 @@
   "license": "ISC",
   "private": false,
   "engines": {
-    "node": ">=22.22.0"
+    "node": ">=26.0.0"
   },
   "bin": {
     "accordance": "dist/main.js"
   },
   "devDependencies": {
     "@thelabnyc/standards": "0.6.0",
-    "@tsconfig/node24": "24.0.6",
+    "@tsconfig/node26": "26.0.2",
+    "@types/node": "26.6.12",
     "@types/request": "2.48.13",
     "@types/request-promise-native": "1.0.21",
     "@types/ssh2": "1.15.6",
