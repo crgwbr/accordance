@@ -54,7 +54,7 @@ Replace `MYLOCALSYSTEM` with whatever you'd like to call your workstation.
 
 ### Install Accordance
 
-On both systems, install Node.js using the instructions in their [installation guide](https://nodejs.org/en/download/package-manager/). On OS X, this means:
+On both systems, install Node.js 26 using the instructions in their [installation guide](https://nodejs.org/en/download/package-manager/). On OS X, this means:
 
 ```bash
 $ brew install node
@@ -63,7 +63,7 @@ $ brew install node
 Or, on Ubuntu:
 
 ```bash
-curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_26.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
