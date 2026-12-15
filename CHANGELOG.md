@@ -1,3 +1,28 @@
+## v0.8.0 (2026-12-15)
+
+### BREAKING CHANGE
+
+- accordance now needs Node 26.
+
+### Feat
+
+- move to Node 26 (#39179)
+
+### Fix
+
+- address review (#39179)
+- keep syncing after unison exits with an error
+- **deps**: relock @commander-js/extra-typings 15.1.0 to match commander
+- **deps**: update dependency commander to ~15.1.0
+- support chokidar 6 watch roots and Node engine floor
+- **deps**: update dependency chokidar to v6
+- **config**: pin YAML dialect for js-yaml v5
+- **deps**: update dependency js-yaml to v5
+- **deps**: align package contract with commander v15 ESM-only
+- **deps**: update dependency commander to v15
+- **deps**: update dependency @commander-js/extra-typings to v15
+- **deps**: update dependency chokidar to v5
+
 ## v0.7.3 (2025-09-17)
 
 ## v0.7.2 (2025-09-17)
