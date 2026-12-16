@@ -24,10 +24,10 @@ cache:
     - node_modules
 
 include:
-  - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.11.0
-  - component: gitlab.com/thelabnyc/thelab-ci-components/precommit@0.11.0
-  - component: gitlab.com/thelabnyc/thelab-ci-components/publish-gitlab-release@0.11.0
-  - component: gitlab.com/thelabnyc/thelab-ci-components/publish-to-npm@0.11.0
+  - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.12.0
+  - component: gitlab.com/thelabnyc/thelab-ci-components/precommit@0.12.0
+  - component: gitlab.com/thelabnyc/thelab-ci-components/publish-gitlab-release@0.12.0
+  - component: gitlab.com/thelabnyc/thelab-ci-components/publish-to-npm@0.12.0
     inputs:
       image: node:26
 
