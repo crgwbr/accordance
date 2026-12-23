@@ -26,7 +26,7 @@ repos:
         exclude: "^.git/"
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.2
+    rev: v4.20.5
     hooks:
       - id: commitizen
 
